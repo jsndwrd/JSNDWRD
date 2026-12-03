@@ -76,11 +76,6 @@ An AI agent that rebooks travel on a traveler's behalf, but only inside a signed
 - [**Nimonspoly**](https://github.com/jsndwrd/Nimonspoly) (C++) and [**Banana Republic**](https://github.com/jsndwrd/Banana-Republic) (JavaFX): OOP board games with bots and a plugin architecture
 - [**Battlecode bots**](https://github.com/jsndwrd/Tubes1_stimaxxing) · [**Ice Sliding Solver**](https://github.com/jsndwrd/Tucil3_13524034_13524068) (UCS/GBFS/A*/IDA*) · [**Octree Voxelizer**](https://github.com/jsndwrd/Tucil2_13524034_13524064) (Go) · [**DOM BFS/DFS Visualizer**](https://github.com/jsndwrd/Tubes2_CranberrySourdough)
 
-**Papers**
-- [Optimizing Hackathon Team Composition with Branch and Bound](https://github.com/jsndwrd/bnb-hacks-optimization)
-- [Eigenvalue Analysis of Critical Stations in the Tokyo Metro Network](https://github.com/jsndwrd/Eigenvalue-Analysis-of-Critical-Stations-in-the-Tokyo-Metro-Network)
-- [Minimum Spanning Trees for Generating Perfect Mazes](https://github.com/jsndwrd/Application-of-Minimum-Spanning-Trees-and-Graph-Theory-in-Generating-Perfect-Mazes)
-
 </details>
 
 ## Experience
