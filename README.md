@@ -24,10 +24,10 @@ I like owning a product from the server it runs on to the screen people use. So 
 
 | Result | Competition | What we built |
 | --- | --- | --- |
-| 🥇 **Grand Prize** | Dimensional Hackathon @ **AdventureX 2026**, China | [NightWatch](https://github.com/joaquingit1/NightWatch): an autonomous Unitree Go2 robot dog that spots fatigue, asks consent, and escorts people to rest |
-| 🥇 **1st, Indonesia** | **ASEAN Data Science Competition** · ASEAN Foundation | AI-calibrated, low-cost PM2.5 sensor network estimating personal haze exposure |
-| 🥇 **1st, Indonesia** | **AI Ready ASEAN Youth Challenge** · AI Singapore | Centralized flood mitigation that cut flood verification time by **93%**; Regional Grand Finals in Singapore |
+| 🥇 **1st, International** | Dimensional Hackathon @ **AdventureX 2026**, China | [NightWatch](https://github.com/joaquingit1/NightWatch): an autonomous Unitree Go2 robot dog that spots fatigue, asks consent, and escorts people to rest |
+| 🥇 **1st, National - Southeast Asia** | **ASEAN Data Science Competition** · ASEAN Foundation | AI-calibrated, low-cost PM2.5 sensor network estimating personal haze exposure |
 | 🥇 **1st, Safety Track** | **Garuda Hacks 7.0** | [SafeTrip](https://github.com/ShibainuID/safetrip): human-in-the-loop railway CCTV safety and investigation system |
+| 🥇 **1st, Indonesia** | **AI Ready ASEAN Youth Challenge** · AI Singapore | Centralized flood mitigation that cut flood verification time by **93%**; Regional Grand Finals in Singapore |
 | 🥈 **2nd Place** | **AI Innovation Challenge**, COMPFEST · Universitas Indonesia | [Fishora](https://github.com/ShibainuID/fishora): AI catch intelligence for Indonesian capture fisheries |
 | 🏅 **Top 8 Grand Finalist** (4th of 241) | **Harvard HSIL Hackathon**, Indonesia | Cognify: passive, privacy-first ADHD relapse early warning from smartphone metadata |
 
