@@ -39,7 +39,7 @@ An emotional-support robot dog on a Unitree Go2. It maps the venue on its own, s
 **[Fishora](https://github.com/ShibainuID/fishora)** · `DINOv3` `RAG` `PGVector` `FastAPI` `PostgreSQL`
 Identifies a landed fish from a photo, has a human confirm it, then writes a source-cited species card with RAG. Field-photo accuracy rose to **86%**, confident mistakes fell from **21.3% to 1.6%**, non-fish images are **always rejected**, and **100%** of card claims are backed by evidence.
 
-**[SafeTrip](https://github.com/ShibainuID/safetrip)** · `YOLO11` `ByteTrack` `Qwen3` `Gemini` · [demo](https://safetrip-one.vercel.app)
+**[SafeTrip](https://github.com/ShibainuID/safetrip)** · `YOLO11` `ByteTrack` `Qwen3` `Gemini`
 Real-time CCTV safety alerts (restricted-zone intrusion, person down, crowd compression), plus an investigation flow that turns a passenger report into a searchable, human-verified CCTV timeline.
 
 **KAT ITB Platform** · `Kubernetes` `RKE2` `Argo CD` `Grafana` `OpenTelemetry`
