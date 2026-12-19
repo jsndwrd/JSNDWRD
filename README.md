@@ -92,13 +92,13 @@ An AI agent that rebooks travel on a traveler's behalf, but only inside a signed
 ## Toolbox
 
 **Infra & DevOps**<br/>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,docker,terraform,argocd,grafana,opentelemetry,githubactions,aws,gcp,linux,bash&perline=11" alt="Infra"/>
+<img src="assets/toolbox-infra.svg" alt="Kubernetes, Docker, Terraform, Argo CD, Grafana, OpenTelemetry, GitHub Actions, AWS, GCP, Linux, Bash"/>
 
 **Backend & Web**<br/>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,go,py,nodejs,hono,fastapi,nextjs,react,vite,tailwindcss,postgresql,redis,supabase,drizzle&perline=14" alt="Web"/>
+<img src="assets/toolbox-web.svg" alt="TypeScript, Go, Python, Node.js, Hono, FastAPI, Next.js, React, Vite, Tailwind CSS, PostgreSQL, Redis, Supabase, Drizzle"/>
 
 **AI & Systems**<br/>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,huggingface,opencv,threejs,cpp,c,java&perline=7" alt="AI and systems"/>
+<img src="assets/toolbox-ai.svg" alt="PyTorch, Hugging Face, OpenCV, Three.js, C++, C, Java"/>
 
 <br/>
 
