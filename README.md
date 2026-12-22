@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://jasonedward.dev"><img src="https://img.shields.io/badge/jasonedward.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.jasonedward.tech"><img src="https://img.shields.io/badge/jasonedward.tech-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/jason-edward-salim/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jasonedwardsalim@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://jasonedward.dev/CV%20Jason%20Edward%20Salim.pdf"><img src="https://img.shields.io/badge/CV-PDF-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"/></a>
+  <a href="https://www.jasonedward.tech/compact"><img src="https://img.shields.io/badge/CV-Web-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"/></a>
 </p>
 
 ---
